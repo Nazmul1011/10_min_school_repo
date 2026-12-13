@@ -1,0 +1,67 @@
+{
+  "app_title": "Notice Board",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "unread_count": "{} unread",
+    "new": "New",
+    "unread": "Unread",
+    "read": "Read",
+    "loading": "Loading notices",
+    "open_link": "Open attachment",
+    "mark_read": "Mark read",
+    "mark_unread": "Mark unread"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{} min ago",
+    "hours_ago": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "body": "New notices from your school show up here",
+    "unread_title": "You're all caught up",
+    "unread_body": "New notices will show up here until you read them",
+    "category_title": "Nothing here yet",
+    "category_body": "There are no notices in this category"
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "body": "Check your connection and try again."
+  },
+  "snack": {
+    "retry": "Retry",
+    "undo": "Undo",
+    "read_failed": "Couldn't mark as read",
+    "unread_failed": "Couldn't mark as unread",
+    "read_all_failed": "Couldn't mark all as read",
+    "refresh_failed": "Couldn't refresh notices",
+    "link_failed": "Couldn't open the attachment",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "english": "English",
+    "bangla": "বাংলা",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "debug": "Debug",
+    "fail_load": "Fail the next load",
+    "fail_load_hint": "Pull to refresh or reload to see it",
+    "fail_save": "Fail the next save",
+    "fail_save_hint": "Open an unread notice to see it roll back",
+    "reload": "Reload from the start"
+  }
+}

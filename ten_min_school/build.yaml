@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          field_rename: snake
+          create_to_json: false
+      freezed:
+        options:
+          to_json: false
